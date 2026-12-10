@@ -1,5 +1,7 @@
 # Resolution of Question 9 of Yong Zhang (2010)
 
+[![unsolved-science PR #4876](https://img.shields.io/badge/unsolved--science-PR%20%234876-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4876)
+
 ## Problem Statement (Verbatim)
 
 From Yong Zhang, *Solved and unsolved problems in generalized notions of amenability for Banach algebras*, Banach Center Publications, Vol. 91 (2010), pp. 441–454, Section 3.3, p. 449:
