@@ -2,6 +2,7 @@
 
 [![unsolved-science PR #4876](https://img.shields.io/badge/unsolved--science-PR%20%234876-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4876)
 [![Verify Lean 4](https://github.com/sntntHb/bac-finite-codimension-bai-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bac-finite-codimension-bai-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25075988.svg)](https://doi.org/10.5281/zenodo.25075988)
 
 ## Problem Statement (Verbatim)
 
