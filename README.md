@@ -1,6 +1,7 @@
 # Resolution of Question 9 of Yong Zhang (2010)
 
 [![unsolved-science PR #4876](https://img.shields.io/badge/unsolved--science-PR%20%234876-blue)](https://github.com/Okidoki9903/unsolved-science/pull/4876)
+[![Verify Lean 4](https://github.com/sntntHb/bac-finite-codimension-bai-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/bac-finite-codimension-bai-lean4/actions/workflows/verify.yml)
 
 ## Problem Statement (Verbatim)
 

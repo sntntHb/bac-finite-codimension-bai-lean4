@@ -1,0 +1,16 @@
+{
+  "title": "Resolution of Question 9 of Yong Zhang (2010)",
+  "description": "Standalone Init-only Lean 4 formalization resolving Question 9 of Yong Zhang (2010): every finite-codimension closed two-sided ideal in a boundedly approximately contractible Banach algebra has a bounded approximate identity (FORM-21555)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
